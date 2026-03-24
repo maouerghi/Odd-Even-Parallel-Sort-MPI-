@@ -263,9 +263,9 @@ int validate_sort(int rank, int size, int local_value) {
         }
         
         if (is_sorted) {
-            printf("✓ SUCCÈS: Le tableau est correctement trié!\n");
+            printf(" SUCCÈS: Le tableau est correctement trié!\n");
         } else {
-            printf("✗ ÉCHEC: Le tableau n'est pas correctement trié!\n");
+            printf(" ÉCHEC: Le tableau n'est pas correctement trié!\n");
         }
         printf("=============================\n\n");
         

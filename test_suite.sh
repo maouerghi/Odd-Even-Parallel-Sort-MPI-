@@ -4,7 +4,6 @@
 # SCRIPT DE TEST EXHAUSTIF - TP MPI N°3
 # ============================================================================
 # Description : Lance des tests complets avec différentes configurations
-# Auteur : Expert Calcul Parallèle
 # Utilisation : ./test_suite.sh
 # ============================================================================
 

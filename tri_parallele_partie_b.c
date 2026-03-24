@@ -506,9 +506,9 @@ int validate_and_print_result(LocalArray *local_arr, int rank, int size, int tot
         }
         
         if (is_sorted) {
-            printf("✓ SUCCÈS: Le tableau est correctement trié!\n");
+            printf(" SUCCÈS: Le tableau est correctement trié!\n");
         } else {
-            printf("✗ ÉCHEC: Le tableau n'est pas correctement trié!\n");
+            printf(" ÉCHEC: Le tableau n'est pas correctement trié!\n");
         }
         printf("\n");
         
