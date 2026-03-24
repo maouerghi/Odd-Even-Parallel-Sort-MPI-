@@ -1,7 +1,5 @@
 /**
- * ============================================================================
  * TP MPI N°3 : Tri Parallèle Pair/Impair - PARTIE B
- * ============================================================================
  * Description : Tri pair/impair parallèle pour un tableau de n éléments
  *               distribués sur p processus (cas n = m*p, m éléments par processus)
  *
@@ -12,7 +10,6 @@
  * 4. Fusion triée des deux sous-listes
  * 5. Conservation de la première moitié ou deuxième moitié selon le rang
  *
- * Auteur : Expert Calcul Parallèle
  * Compilation : mpicc -O2 -Wall tri_parallele_partie_b.c -o tri_b
  * Exécution   : mpirun -np 4 ./tri_b
  * ============================================================================
@@ -368,12 +365,10 @@ void odd_even_sort_array(LocalArray *local_arr, int rank, int size) {
     int num_iterations = size / 2;
     
     if (rank == 0) {
-        printf("\n╔═══════════════════════════════════════════════════════╗\n");
-        printf("║     TRI PAIR/IMPAIR AVEC LISTES (n=m*p)              ║\n");
-        printf("║     Processus: %d, Éléments par processus: %d       ║\n", 
+        printf("     TRI PAIR/IMPAIR AVEC LISTES (n=m*p)              \n");
+        printf("     Processus: %d, Éléments par processus: %d       \n", 
                size, local_arr->size);
-        printf("║     Itérations: %d                                  ║\n", num_iterations);
-        printf("╚═══════════════════════════════════════════════════════╝\n\n");
+        printf("    Itérations: %d                                  \n", num_iterations);
     }
     
     /* Étape 1 : Tri local de chaque processus */
